@@ -45,7 +45,7 @@ Directly - no way. But there is a way: first upload files to the virtual machine
 First method: scp root@%vps_ip_address%:/path/to/file . - shall download /path/to/file into the current directory
 Second method: install Midnight Commander file manager (mc) and login into VPS machine through the F9 menu -> Right -> Shell link… -> root@vps_id_address%->enter password. Right pane of mc should list the VPS filesystem; selected files & folders could be copied with F5. Press TAB to switch between panes.
 
-![](1.png)
+![Кортинко](./1.png)
 
  
 ### How to manage Ubuntu packages in Docker
