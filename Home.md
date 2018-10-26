@@ -5,13 +5,13 @@
 ### How to login into server with SSH
  
 ```
-ssh -a root@%ip_address%
+ssh -A root@%vps_ip_address%
 ```
  
 For example:
  
 ```
-ssh -a root@85.17.45.19
+ssh -A root@85.17.45.19
 ```
  
 ### How to manage Docker
@@ -23,7 +23,7 @@ docker-compose exec tf bash
 ``` 
 show Docker container **logs**:
 ```
-docker-compose logs
+docker-compose logs tf
 ``` 
 **start** the jupyter-notebook container:
 ```
@@ -38,12 +38,27 @@ docker-compose stop tf
 docker-compose restart tf
 ```
  
-### How to upload SSH file (s) directly to the docker via the terminal
-Directly - no way. But there is a way: first upload files to the virtual machine. By volume directive in the file ~/tensorflowdocker/docker-compose.yml to connect the files to the container with Jupiter to an arbitrary folder.
+### How to upload file(s) directly to the docker via the terminal
+Upload file to the virtual machine by `scp` into ~/tensorflowdocker/data folder:
+```
+scp /path/to/file/on/localhost root@%vps_ip_address%:~/tensorflowdocker/data/
+```
+Or the same for whole folder:
+```
+scp -r /path/to/localhost/folder/ root@%vps_ip_address%:~/tensorflowdocker/data/
+```
+`~/tensorflowdocker/data/` already mounted into jupyter container, now you could find your data in `/opt/data` inside the container or from jupyter
+
  
 ### How to transfer files from VPS
-First method: scp root@%vps_ip_address%:/path/to/file . - shall download /path/to/file into the current directory
-Second method: install Midnight Commander file manager (mc) and login into VPS machine through the F9 menu -> Right -> Shell link… -> root@vps_id_address%->enter password. Right pane of mc should list the VPS filesystem; selected files & folders could be copied with F5. Press TAB to switch between panes.
+This command shall download all data into the current directory on your localhost: 
+```
+scp -r root@%vps_ip_address%:~/tensorflowdocker/data/ .
+```
+
+**Second method**: install Midnight Commander file manager (mc) and login into VPS machine through the  
+F9 menu -> Right -> Shell link… -> root@vps_ip_address%->enter password.  
+Right pane of mc should list the VPS filesystem; selected files & folders could be copied with F5. Press TAB to switch between panes.  
 
 ![Кортинко](https://github.com/vilorij/hackmos/blob/master/1.png)
 
@@ -85,15 +100,18 @@ ssh root@%ip_address%
 scp root@%vps_ip_address%:/path/to/file
 ```
 
-> _**NOTE:**_ NVIDIA CUDA Toolkit and utilities are available from the Terminal.
- 
- 
- 
+> _**NOTE:**_ NVIDIA CUDA Toolkit and utilities are available from the Terminal.  
+  
+  
+  
+  
 # Instruction for Cloud Servers 
 
 ***
-Follow the link: https://www.reg.ru/cloudvps/order_free?token=hackmoscow2018
-It is enough of one account per command. After creating the server, the letter with a root-password will be sent to the specified e-mail.
+For the VPS order follow the link: https://www.reg.ru/cloudvps/order_free?token=hackmoscow2018  
+
+> _**NOTE**_: It is enough of one account per command.
+> After creating the server, the letter with a root-password will be sent to the specified e-mail.
 
 ![Кортинко](https://github.com/vilorij/hackmos/blob/master/3.png)
 _Завершение регистрации в облачных серверах_
