@@ -102,28 +102,29 @@ _Завершение регистрации в облачных сервера�
 After registration you will be taken to the servers management panel. Ignore the message «Your account is not protected enough». There is no need for this on Hackathon.
 
 ![Кортинко](https://github.com/vilorij/hackmos/blob/master/4.png)
-Панель управления серверами
+_Панель управления серверами_
  
  
 On the «Service's Balance» tab make sure that the bonus balance is equal to 250 bonuses. If there are no bonuses, refer to REG.RU rack. 
 
 ![Кортинко](https://github.com/vilorij/hackmos/blob/master/5.png)
-Вкладка «Баланс услуги»
+_Вкладка «Баланс услуги»_
  
 To create a server, push «Add server» button on «Servers» tab. There will be enough bonuses for three days of work of one Cloud-4 server or two Cloud-3 servers. 
 
 ![Кортинко](https://github.com/vilorij/hackmos/blob/master/6.png)
-Выбор параметров сервера
+_Выбор параметров сервера_
 
 If you need more resources, then you should reconsider the idea of your project.You can use applications, but make sure that the set of incoming software suits you.
  
 After creating the server, copy the password and save it. 
 ![Кортинко](https://github.com/vilorij/hackmos/blob/master/7.png)
-Процесс создания сервера
+_Процесс создания сервера_
  
  
 Click on the server name and go to the server management page. 
-Страница управления сервером
+![Кортинко](https://github.com/vilorij/hackmos/blob/master/8.png)
+_Страница управления сервером_
  
 
 
