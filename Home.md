@@ -45,7 +45,7 @@ Directly - no way. But there is a way: first upload files to the virtual machine
 First method: scp root@%vps_ip_address%:/path/to/file . - shall download /path/to/file into the current directory
 Second method: install Midnight Commander file manager (mc) and login into VPS machine through the F9 menu -> Right -> Shell link… -> root@vps_id_address%->enter password. Right pane of mc should list the VPS filesystem; selected files & folders could be copied with F5. Press TAB to switch between panes.
 
-![Кортинко](./1.png)
+![Кортинко](https://github.com/vilorij/hackmos/blob/master/1.png)
 
  
 ### How to manage Ubuntu packages in Docker
@@ -75,8 +75,7 @@ Mon Oct  8 10:16:43 2018
 ### How to do all of above from within the Jupyter Notebook
 
 To open Jupyter built-in terminal, locate an item “Terminal” in the top right “New” drop-down menu:
-
-
+![Кортинко](https://github.com/vilorij/hackmos/blob/master/2.png)
 
 To connect remote SSH servers from Jupyter Notebook Terminal, install and use ssh/scp tools:
 
@@ -96,24 +95,30 @@ scp root@%vps_ip_address%:/path/to/file
 Follow the link: https://www.reg.ru/cloudvps/order_free?token=hackmoscow2018
 It is enough of one account per command. After creating the server, the letter with a root-password will be sent to the specified e-mail.
 
-Завершение регистрации в облачных серверах
+![Кортинко](https://github.com/vilorij/hackmos/blob/master/3.png)
+_Завершение регистрации в облачных серверах_
  
  
 After registration you will be taken to the servers management panel. Ignore the message «Your account is not protected enough». There is no need for this on Hackathon.
 
+![Кортинко](https://github.com/vilorij/hackmos/blob/master/4.png)
 Панель управления серверами
  
  
 On the «Service's Balance» tab make sure that the bonus balance is equal to 250 bonuses. If there are no bonuses, refer to REG.RU rack. 
 
+![Кортинко](https://github.com/vilorij/hackmos/blob/master/5.png)
 Вкладка «Баланс услуги»
  
 To create a server, push «Add server» button on «Servers» tab. There will be enough bonuses for three days of work of one Cloud-4 server or two Cloud-3 servers. 
 
+![Кортинко](https://github.com/vilorij/hackmos/blob/master/6.png)
 Выбор параметров сервера
+
 If you need more resources, then you should reconsider the idea of your project.You can use applications, but make sure that the set of incoming software suits you.
  
 After creating the server, copy the password and save it. 
+![Кортинко](https://github.com/vilorij/hackmos/blob/master/7.png)
 Процесс создания сервера
  
  
